@@ -33,11 +33,11 @@
                                                               |
                                                               v
                                                     ----------------------
-                                                   |                      |
-                                                   |    Show dialog to    |
-                                                   |    enter details     |<------
-                                                   |                      |      |
-                                                   |                      |      |
+                                                   | Show dialog to       |
+                                                   | select work-package, |
+                                                   | enter date, comment, |<------
+                                                   | select activity and  |      |
+                                                   | enter billable hours |      |
                                                     ----------------------       |
                                                               |                  |
                                                               |                  |
@@ -55,11 +55,12 @@
                                                               |
                                                               |
                                                               v
-                                                         ..............
-                                                       .                .
-                                                     .                     .
-                                                   .                         .
-                                                  .   Save to OpenProject    . 
-                                                    .                      . 
-                                                      .                  . 
-                                                         ...............
+                                                       _________________
+                                                     .                   .
+                                                    /                     \ 
+                                                   .                       .   
+                                                   |  Save to OpenProject  | 
+                                                   .                       .
+                                                    \                     /  
+                                                     . _________________ .
+

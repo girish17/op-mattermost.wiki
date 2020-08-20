@@ -7,3 +7,4 @@ op-mattermost uses following RESTful HTTP endpoints
 * `POST /getTimeLog` - Used for fetching all time logs of current user from OpenProject
 * `POST /createWP` - Used to create a new work package for a project in OpenProject
 * `POST /saveWP` - Hits when dialog submit request is made on click of submit button for create work package dialog
+* `POST /bye` - Bye message to user from the integration

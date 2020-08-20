@@ -1,5 +1,3 @@
-## COPYING
-
 Copyright (C) 2020, 2019 Girish M
 
 This program is free software: you can redistribute it and/or modify

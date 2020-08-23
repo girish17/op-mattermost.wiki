@@ -1,22 +1,10 @@
                                                           ...........
                                                        ..             ..
                                                     ..                   ..
-                                           ------>.      /op [hours]        .
-                                           |       ..                    ..
-                                           |          ..              ..
-                                           |             ............
-                                           |                  |
-                                           |                  |
-                                           |                  |
-                                           |                  v
-                                           |                 /  \
-                                           |               /      \
-                                           |             /          \
-                                           |           / hours valid? \
-                                           ----------- \              /
-                                                         \          /
-                                                           \      /
-                                                             \  /
+                                                  .  /op and click logtime  .
+                                                   ..       button       ..
+                                                      ..              ..
+                                                         ............
                                                               |
                                                               |
                                                               |
@@ -31,13 +19,25 @@
                                                               |
                                                               |
                                                               |
+                                                              V
+                                                    ----------------------
+                                                   |                      |
+                                                   |   Show work package  |
+                                                   |     select with      |
+                                                   |      search bar      |
+                                                   |                      |
+                                                    ----------------------
+                                                              |
+                                                              |
+                                                              |
                                                               v
                                                     ----------------------
                                                    | Show dialog to       |
                                                    | select work-package, |
                                                    | enter date, comment, |<------
                                                    | select activity and  |      |
-                                                   | enter billable hours |      |
+                                                   | enter spent and      |      | 
+                                                   | billable hours       |      |
                                                     ----------------------       |
                                                               |                  |
                                                               |                  |

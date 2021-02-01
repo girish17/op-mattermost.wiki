@@ -1,2 +1,2 @@
-The unit testing of methods in ES6 (JavaScript) is done through Mocha, Chai and Sinon frameworks. Currently, all the test files are placed under the `test` directory in the project home. The files in `test` directory are -
+The unit testing of methods in ES6 (JavaScript) is done through [Mocha, Chai and Sinon frameworks](https://medium.com/caffeine-and-testing/testing-with-mocha-chai-sinon-quick-start-guide-12f3e47b1a79). Currently, all the test files are placed under the `test` directory in the project home. The files in `test` directory are -
 * [utilTest.js](https://github.com/girish17/op-mattermost/blob/master/test/utilTest.js) - Contains unit tests for [util.js](https://github.com/girish17/op-mattermost/blob/master/resource/util.js) methods to test date and hours.

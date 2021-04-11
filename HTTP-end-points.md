@@ -5,6 +5,7 @@ op-mattermost uses following RESTful HTTP endpoints
 * `POST /projSel` - Invoked on selection of project in the select box.
 * `GET /getLogo` - Used for rendering OpenProject logo in the dialog as an icon.
 * `POST /getTimeLog` - Used for fetching all time logs of current user from OpenProject
+* `POST /delTimeLog` - Used for deleting a time entry logged by current user. Uses `DELETE` HTTP method API of OpenProject.  
 * `POST /createWP` - Used to create a new work package for a project in OpenProject
 * `POST /saveWP` - Hits when dialog submit request is made on click of submit button for create work package dialog
 * `POST /bye` - Bye message to user from the integration

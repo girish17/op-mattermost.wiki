@@ -4,7 +4,7 @@
 An integration between [OpenProject](https://openproject.org) and [Mattermost](https://mattermost.org). Currently, supports logging time for a work-package, create work-package and get time logs in OpenProject using a slash command (`/op`) created in Mattermost.
 
 ## Why develop op-mattermost?
-The integration is needed for logging time for work done in a friendly and convenient way with the help of bot conversation. Also, it is useful in tasks such as create work package, view time logs for a user and others. More use cases can potentially be supported through slash commands or a plugin.
+The integration is needed for logging time for work done in a friendly and convenient way with the help of bot conversation. Also, it is useful in tasks such as create work package, view and delete time logs for a user and others. More use cases can potentially be supported through slash commands or a plugin.
 
 ## Why OpenProject and Mattermost?
 OpenProject is an open source project management tool available for enterprises. Mattermost is also a libre and open source communication tool which supports bots and integrations useful for teams. OpenProject integration for Mattermost serves as a convenient way to use project management features through a simplified chat with bots. 

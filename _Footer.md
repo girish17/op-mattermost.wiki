@@ -1,4 +1,4 @@
-Copyright (C) 2021, 2020, 19 Girish M
+Copyright (C) 2019 to present, Girish M
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3
